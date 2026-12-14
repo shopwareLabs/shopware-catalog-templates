@@ -44,5 +44,13 @@
     "cg_internal_note": "Demo batch XF4O"
   },
   "manufacturerName": "Cedarroot",
-  "baseImagePrompt": "Vegetable Seed Starter Kit - Kitchen Garden - 6 Varieties, Multicolor finish"
+  "baseImagePrompt": "Vegetable Seed Starter Kit - Kitchen Garden - 6 Varieties, Multicolor finish",
+  "packaging": {
+    "unitShortCode": "pc",
+    "purchaseUnit": 6,
+    "referenceUnit": 1,
+    "packUnit": "Pack",
+    "packUnitPlural": "Packs",
+    "unitName": "Piece"
+  }
 }

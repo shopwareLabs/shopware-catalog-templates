@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch W2O5"
   },
   "manufacturerName": "Lunessa Color",
-  "baseImagePrompt": "Creamy Lip Liner - Cocoa Rose - Smooth Glide"
+  "baseImagePrompt": "Creamy Lip Liner - Cocoa Rose - Smooth Glide",
+  "salePriceStyle": "list-price"
 }

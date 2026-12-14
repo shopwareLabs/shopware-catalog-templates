@@ -52,5 +52,6 @@
     "cg_internal_note": "Demo batch DLAU"
   },
   "manufacturerName": "Cavelle Row",
-  "baseImagePrompt": "Woven Straw Sun Hat - Natural - Wide Brim"
+  "baseImagePrompt": "Woven Straw Sun Hat - Natural - Wide Brim",
+  "salePriceStyle": "list-price"
 }

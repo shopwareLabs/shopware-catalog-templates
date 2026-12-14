@@ -59,5 +59,6 @@
         "50ml": 1
       }
     }
-  ]
+  ],
+  "salePriceStyle": "list-price"
 }

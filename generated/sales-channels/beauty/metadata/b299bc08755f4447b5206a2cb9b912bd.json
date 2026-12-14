@@ -47,5 +47,6 @@
     "cg_internal_note": "Demo batch LH7P"
   },
   "manufacturerName": "Lunessa Color",
-  "baseImagePrompt": "Pressed Blush Compact - Peach Rose - Soft Matte"
+  "baseImagePrompt": "Pressed Blush Compact - Peach Rose - Soft Matte",
+  "priceDisplay": "tiered-price"
 }

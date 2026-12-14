@@ -49,5 +49,7 @@
     "cg_internal_note": "Demo batch MIKD"
   },
   "manufacturerName": "Drelmont Wear",
-  "baseImagePrompt": "Leather Chelsea Boots - Dark Brown - Elastic Side"
+  "baseImagePrompt": "Leather Chelsea Boots - Dark Brown - Elastic Side",
+  "priceDisplay": "regulation-price",
+  "salePriceStyle": "regulation-price"
 }

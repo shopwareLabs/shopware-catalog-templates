@@ -108,5 +108,6 @@
       "hex": "#c9e2f2",
       "family": "blue"
     }
-  ]
+  ],
+  "priceDisplay": "variant-parent-price"
 }

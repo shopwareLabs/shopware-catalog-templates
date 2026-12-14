@@ -49,5 +49,6 @@
     "cg_internal_note": "Demo batch 15AW"
   },
   "manufacturerName": "Drelmont Wear",
-  "baseImagePrompt": "Wool-Blend Overcoat - Camel - Notched Lapel, Wool Blend construction"
+  "baseImagePrompt": "Wool-Blend Overcoat - Camel - Notched Lapel, Wool Blend construction",
+  "salePriceStyle": "regulation-price"
 }

@@ -47,5 +47,13 @@
     "cg_internal_note": "Demo batch E3HR"
   },
   "manufacturerName": "Tavique Atelier",
-  "baseImagePrompt": "Essential Eye Brush Set - Rose Gold - Five Piece, Synthetic Bristles construction"
+  "baseImagePrompt": "Essential Eye Brush Set - Rose Gold - Five Piece, Synthetic Bristles construction",
+  "packaging": {
+    "unitShortCode": "pc",
+    "purchaseUnit": 5,
+    "referenceUnit": 1,
+    "packUnit": "Set",
+    "packUnitPlural": "Sets",
+    "unitName": "Piece"
+  }
 }

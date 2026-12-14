@@ -52,5 +52,7 @@
     "cg_internal_note": "Demo batch 8A98"
   },
   "manufacturerName": "Cavelle Row",
-  "baseImagePrompt": "Structured Shoulder Bag - Cognac - Gold-Tone Hardware, Faux Leather construction"
+  "baseImagePrompt": "Structured Shoulder Bag - Cognac - Gold-Tone Hardware, Faux Leather construction",
+  "priceDisplay": "list-price",
+  "salePriceStyle": "list-price"
 }

@@ -52,5 +52,6 @@
     "cg_internal_note": "Demo batch HPQ7"
   },
   "manufacturerName": "Tessaro Goods",
-  "baseImagePrompt": "Soft Knit Beanie - Charcoal - Ribbed Cuff"
+  "baseImagePrompt": "Soft Knit Beanie - Charcoal - Ribbed Cuff",
+  "salePriceStyle": "regulation-price"
 }

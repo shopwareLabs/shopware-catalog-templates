@@ -44,5 +44,15 @@
     "cg_internal_note": "Demo batch DA1U"
   },
   "manufacturerName": "Cedarroot",
-  "baseImagePrompt": "Herb Seed Collection - Kitchen Garden - 6 Varieties"
+  "baseImagePrompt": "Herb Seed Collection - Kitchen Garden - 6 Varieties",
+  "packaging": {
+    "unitShortCode": "pc",
+    "purchaseUnit": 6,
+    "referenceUnit": 1,
+    "packUnit": "Pack",
+    "packUnitPlural": "Packs",
+    "unitName": "Piece"
+  },
+  "priceDisplay": "reference-price",
+  "salePriceStyle": "list-price"
 }

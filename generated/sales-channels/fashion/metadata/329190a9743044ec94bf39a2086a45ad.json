@@ -52,5 +52,6 @@
     "cg_internal_note": "Demo batch TPAQ"
   },
   "manufacturerName": "Brelwick Leather",
-  "baseImagePrompt": "Classic Leather Belt - Black - Brushed Silver Buckle"
+  "baseImagePrompt": "Classic Leather Belt - Black - Brushed Silver Buckle",
+  "salePriceStyle": "regulation-price"
 }

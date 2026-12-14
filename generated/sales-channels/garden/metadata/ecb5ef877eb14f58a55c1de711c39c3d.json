@@ -109,5 +109,6 @@
       "hex": "#808000",
       "family": "green"
     }
-  ]
+  ],
+  "salePriceStyle": "list-price"
 }

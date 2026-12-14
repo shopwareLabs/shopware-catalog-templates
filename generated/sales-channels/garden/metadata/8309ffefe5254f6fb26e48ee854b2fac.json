@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch 6BPF"
   },
   "manufacturerName": "Alderweave",
-  "baseImagePrompt": "Garden Parasol - Sand - Crank Lift, Polyester construction"
+  "baseImagePrompt": "Garden Parasol - Sand - Crank Lift, Polyester construction",
+  "salePriceStyle": "regulation-price"
 }

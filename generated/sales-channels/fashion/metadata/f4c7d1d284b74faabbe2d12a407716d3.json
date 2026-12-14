@@ -47,5 +47,14 @@
     "cg_internal_note": "Demo batch JVVF"
   },
   "manufacturerName": "Velmora Atelier",
-  "baseImagePrompt": "Gold-Tone Hoop Earrings - Polished Gold - Small, Gold-Tone Metal construction"
+  "baseImagePrompt": "Gold-Tone Hoop Earrings - Polished Gold - Small, Gold-Tone Metal construction",
+  "packaging": {
+    "unitShortCode": "pc",
+    "purchaseUnit": 2,
+    "referenceUnit": 1,
+    "packUnit": "Pair",
+    "packUnitPlural": "Pairs",
+    "unitName": "Piece"
+  },
+  "priceDisplay": "reference-price"
 }

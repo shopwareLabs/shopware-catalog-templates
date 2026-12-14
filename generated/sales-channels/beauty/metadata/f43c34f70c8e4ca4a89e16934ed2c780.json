@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch 7YB5"
   },
   "manufacturerName": "Mirelle Tools",
-  "baseImagePrompt": "Compact Brush Cleaning Pad - Lavender - Textured Silicone"
+  "baseImagePrompt": "Compact Brush Cleaning Pad - Lavender - Textured Silicone",
+  "salePriceStyle": "regulation-price"
 }

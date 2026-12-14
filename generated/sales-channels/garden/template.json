@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "name": "garden",
   "description": "Garden brings together everything you need to grow, furnish and enjoy your outdoor space, from healthy plants and practical gardening essentials to comfortable patio furniture. Find thoughtful picks for balconies, backyards and every green space in between.",
-  "createdAt": "2026-11-11T10:27:40.451Z",
+  "createdAt": "2026-12-14T19:00:54.317Z",
   "generator": {
     "version": "2.0.0",
-    "commit": "1b5ca46"
+    "commit": "0ce5121"
   },
   "content": {
     "products": 90,
@@ -82,6 +82,17 @@
         "provider": "openai",
         "model": "gpt-6-luna"
       }
+    },
+    "hydrate:packaging": {
+      "at": "2026-12-14T15:33:37.412Z",
+      "generator": {
+        "version": "2.0.0",
+        "commit": "36ef71b"
+      },
+      "text": {
+        "provider": "openai",
+        "model": "gpt-6-luna"
+      }
     }
   },
   "testedOn": [
@@ -113,7 +124,7 @@
       "lane": "trunk",
       "shopwareVersion": "6.7.9999999.9999999-dev",
       "passed": true,
-      "testedAt": "2026-11-11"
+      "testedAt": "2026-12-14"
     }
   ],
   "models": {

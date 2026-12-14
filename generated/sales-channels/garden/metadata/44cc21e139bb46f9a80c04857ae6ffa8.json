@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch FZDA"
   },
   "manufacturerName": "Cedarroot",
-  "baseImagePrompt": "Raised Garden Bed - Natural Cedar - Rectangular, Cedar wood construction"
+  "baseImagePrompt": "Raised Garden Bed - Natural Cedar - Rectangular, Cedar wood construction",
+  "salePriceStyle": "list-price"
 }

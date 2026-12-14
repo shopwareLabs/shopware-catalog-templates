@@ -54,5 +54,6 @@
     "cg_internal_note": "Demo batch 8Q7R"
   },
   "manufacturerName": "Alderweave",
-  "baseImagePrompt": "Garden Dining Chair - Matte Black - Open Weave, Woven Resin construction"
+  "baseImagePrompt": "Garden Dining Chair - Matte Black - Open Weave, Woven Resin construction",
+  "salePriceStyle": "list-price"
 }

@@ -51,5 +51,6 @@
     "cg_internal_note": "Demo batch QC43"
   },
   "manufacturerName": "Velmora Atelier",
-  "baseImagePrompt": "Leather Ankle Boots - Black - Block Heel"
+  "baseImagePrompt": "Leather Ankle Boots - Black - Block Heel",
+  "priceDisplay": "tiered-price"
 }

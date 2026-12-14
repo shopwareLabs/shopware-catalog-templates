@@ -46,5 +46,7 @@
     "cg_internal_note": "Demo batch G44H"
   },
   "manufacturerName": "Dewvale",
-  "baseImagePrompt": "Digital Water Timer - Single Outlet - Black"
+  "baseImagePrompt": "Digital Water Timer - Single Outlet - Black",
+  "priceDisplay": "list-price",
+  "salePriceStyle": "list-price"
 }

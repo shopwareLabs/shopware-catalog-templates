@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch W32N"
   },
   "manufacturerName": "Avenelle Derm",
-  "baseImagePrompt": "Gentle Daily Face Cleanser - Oat Extract - 150ml"
+  "baseImagePrompt": "Gentle Daily Face Cleanser - Oat Extract - 150ml",
+  "salePriceStyle": "list-price"
 }

@@ -59,6 +59,17 @@
         "provider": "openai",
         "model": "gpt-6-luna"
       }
+    },
+    "hydrate:packaging": {
+      "at": "2026-12-14T15:33:31.120Z",
+      "generator": {
+        "version": "2.0.0",
+        "commit": "36ef71b"
+      },
+      "text": {
+        "provider": "openai",
+        "model": "gpt-6-luna"
+      }
     }
   }
 }

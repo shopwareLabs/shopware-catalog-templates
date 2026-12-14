@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch JCEB"
   },
   "manufacturerName": "Mirelle Tools",
-  "baseImagePrompt": "Makeup Brush Set - Rose Gold - 8-Piece"
+  "baseImagePrompt": "Makeup Brush Set - Rose Gold - 8-Piece",
+  "salePriceStyle": "regulation-price"
 }

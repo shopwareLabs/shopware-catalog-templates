@@ -855,7 +855,7 @@
       "id": "d68429a870ac42818b2d246d4a44fdb7",
       "name": "Gold Hoop Earrings - Polished Gold - Medium",
       "description": "<p>Add an effortless finishing touch to your everyday rotation with these polished gold hoop earrings. Their graceful, rounded profile offers the familiar appeal of a classic hoop, while a medium scale gives them enough presence to stand out without feeling overdone. Wear them with a crisp shirt and tailored layers for work, or pair them with a simple dress for an easy evening look.</p><p>The smooth, reflective finish catches the light with a subtle glow and complements a broad range of colors and personal styles. A secure post fastening keeps the earrings comfortably in place, and the lightweight design makes them suitable for extended wear. Their clean shape also layers easily with smaller studs or other understated jewelry when you want a more considered ear stack.</p><p>Designed to be worn often, these hoops balance simplicity with a polished appearance. They make a thoughtful gift for someone who appreciates versatile accessories, and are equally well suited to refreshing your own jewelry collection. Keep them in a jewelry pouch when not in use to help maintain their finish.</p>",
-      "price": 43.99,
+      "price": 33.99,
       "stock": 60,
       "primaryCategoryId": "c45f19637bc54ea5b0341266d51ac2b8",
       "categoryIds": [
@@ -908,7 +908,15 @@
           "cg_internal_note": "Demo batch 4XU0"
         },
         "manufacturerName": "Cavelle Row",
-        "baseImagePrompt": "Gold Hoop Earrings - Polished Gold - Medium, Metal construction"
+        "baseImagePrompt": "Gold Hoop Earrings - Polished Gold - Medium, Metal construction",
+        "packaging": {
+          "unitShortCode": "pc",
+          "purchaseUnit": 2,
+          "referenceUnit": 1,
+          "packUnit": "Pair",
+          "packUnitPlural": "Pairs",
+          "unitName": "Piece"
+        }
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -1041,7 +1049,8 @@
             "hex": "#722f37",
             "family": "red"
           }
-        ]
+        ],
+        "priceDisplay": "variant-parent-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -1516,7 +1525,8 @@
           "cg_internal_note": "Demo batch DLAU"
         },
         "manufacturerName": "Cavelle Row",
-        "baseImagePrompt": "Woven Straw Sun Hat - Natural - Wide Brim"
+        "baseImagePrompt": "Woven Straw Sun Hat - Natural - Wide Brim",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -1659,7 +1669,7 @@
       "id": "f4c7d1d284b74faabbe2d12a407716d3",
       "name": "Gold-Tone Hoop Earrings - Polished Gold - Small",
       "description": "<p>Give everyday looks a subtle touch of shine with these small gold-tone hoop earrings. Their clean, rounded silhouette is a modern jewelry staple: polished enough to complement occasionwear, yet understated enough to wear with a simple shirt, knit, or casual weekend outfit.</p><p>The compact scale makes these hoops easy to style on their own or alongside other delicate pieces. A smooth reflective finish catches the light without overpowering your look, and the classic shape pairs naturally with both warm and neutral palettes. Wear them with hair pulled back to highlight their simple form, or let them add a quiet finishing detail to a layered outfit.</p><p>Designed with versatility in mind, these earrings make a thoughtful gift and a reliable addition to a jewelry collection. Keep them in their protective packaging when not in use, and avoid contact with perfumes, lotions, and water to help preserve the finish. Gently wipe with a soft, dry cloth after wearing. Their timeless proportions make them easy to reach for, whether dressing for a relaxed day or a special evening.</p>",
-      "price": 30.99,
+      "price": 28.99,
       "stock": 50,
       "primaryCategoryId": "c45f19637bc54ea5b0341266d51ac2b8",
       "categoryIds": [
@@ -1716,7 +1726,16 @@
           "cg_internal_note": "Demo batch JVVF"
         },
         "manufacturerName": "Velmora Atelier",
-        "baseImagePrompt": "Gold-Tone Hoop Earrings - Polished Gold - Small, Gold-Tone Metal construction"
+        "baseImagePrompt": "Gold-Tone Hoop Earrings - Polished Gold - Small, Gold-Tone Metal construction",
+        "packaging": {
+          "unitShortCode": "pc",
+          "purchaseUnit": 2,
+          "referenceUnit": 1,
+          "packUnit": "Pair",
+          "packUnitPlural": "Pairs",
+          "unitName": "Piece"
+        },
+        "priceDisplay": "reference-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -1789,7 +1808,9 @@
           "cg_internal_note": "Demo batch 8A98"
         },
         "manufacturerName": "Cavelle Row",
-        "baseImagePrompt": "Structured Shoulder Bag - Cognac - Gold-Tone Hardware, Faux Leather construction"
+        "baseImagePrompt": "Structured Shoulder Bag - Cognac - Gold-Tone Hardware, Faux Leather construction",
+        "priceDisplay": "list-price",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -2122,7 +2143,8 @@
           "cg_internal_note": "Demo batch QC43"
         },
         "manufacturerName": "Velmora Atelier",
-        "baseImagePrompt": "Leather Ankle Boots - Black - Block Heel"
+        "baseImagePrompt": "Leather Ankle Boots - Black - Block Heel",
+        "priceDisplay": "tiered-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -2191,7 +2213,8 @@
           "cg_internal_note": "Demo batch Y48L"
         },
         "manufacturerName": "Cavelle Row",
-        "baseImagePrompt": "Wrap Midi Dress - Dusty Rose - V-Neck"
+        "baseImagePrompt": "Wrap Midi Dress - Dusty Rose - V-Neck",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -2324,7 +2347,8 @@
           "cg_internal_note": "Demo batch MJBV"
         },
         "manufacturerName": "Cavelle Row",
-        "baseImagePrompt": "Structured Shoulder Bag - Cognac - Top Handle, Synthetic Leather construction"
+        "baseImagePrompt": "Structured Shoulder Bag - Cognac - Top Handle, Synthetic Leather construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -2726,7 +2750,8 @@
           "cg_internal_note": "Demo batch 9WTB"
         },
         "manufacturerName": "Velmora Atelier",
-        "baseImagePrompt": "Leather Crossbody Bag - Cognac - Structured"
+        "baseImagePrompt": "Leather Crossbody Bag - Cognac - Structured",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -2867,7 +2892,8 @@
           "cg_internal_note": "Demo batch U69Z"
         },
         "manufacturerName": "Velmora Atelier",
-        "baseImagePrompt": "Knit Cardigan - Cream - Ribbed, Cotton Blend construction"
+        "baseImagePrompt": "Knit Cardigan - Cream - Ribbed, Cotton Blend construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -3190,7 +3216,8 @@
           "cg_internal_note": "Demo batch 671R"
         },
         "manufacturerName": "Velmora Atelier",
-        "baseImagePrompt": "Woven Sun Hat - Natural - Wide Brim, Woven Straw construction"
+        "baseImagePrompt": "Woven Sun Hat - Natural - Wide Brim, Woven Straw construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -3529,7 +3556,8 @@
             "hex": "#1e3a5f",
             "family": "blue"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -4811,7 +4839,9 @@
           "cg_internal_note": "Demo batch MIKD"
         },
         "manufacturerName": "Drelmont Wear",
-        "baseImagePrompt": "Leather Chelsea Boots - Dark Brown - Elastic Side"
+        "baseImagePrompt": "Leather Chelsea Boots - Dark Brown - Elastic Side",
+        "priceDisplay": "regulation-price",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -5141,7 +5171,8 @@
           "cg_internal_note": "Demo batch 15AW"
         },
         "manufacturerName": "Drelmont Wear",
-        "baseImagePrompt": "Wool-Blend Overcoat - Camel - Notched Lapel, Wool Blend construction"
+        "baseImagePrompt": "Wool-Blend Overcoat - Camel - Notched Lapel, Wool Blend construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -5279,7 +5310,8 @@
             "hex": "#d2b48c",
             "family": "beige"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -5951,7 +5983,8 @@
             "hex": "#8b7d6b",
             "family": "brown"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -6425,7 +6458,8 @@
           "cg_internal_note": "Demo batch HRWR"
         },
         "manufacturerName": "Brelwick Leather",
-        "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Stainless Steel construction"
+        "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Stainless Steel construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -6764,7 +6798,8 @@
           "cg_internal_note": "Demo batch TPAQ"
         },
         "manufacturerName": "Brelwick Leather",
-        "baseImagePrompt": "Classic Leather Belt - Black - Brushed Silver Buckle"
+        "baseImagePrompt": "Classic Leather Belt - Black - Brushed Silver Buckle",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -6833,7 +6868,8 @@
           "cg_internal_note": "Demo batch OU3W"
         },
         "manufacturerName": "Tessaro Goods",
-        "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Gold-tone alloy construction"
+        "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Gold-tone alloy construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -6973,7 +7009,8 @@
           "cg_internal_note": "Demo batch 2ND2"
         },
         "manufacturerName": "Tessaro Goods",
-        "baseImagePrompt": "Classic Cat-Eye Sunglasses - Tortoiseshell - Smoke Lens, Acetate construction"
+        "baseImagePrompt": "Classic Cat-Eye Sunglasses - Tortoiseshell - Smoke Lens, Acetate construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -7239,7 +7276,8 @@
             "hex": "#722f37",
             "family": "red"
           }
-        ]
+        ],
+        "priceDisplay": "variant-cheapest-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -7500,7 +7538,8 @@
           "cg_internal_note": "Demo batch HPQ7"
         },
         "manufacturerName": "Tessaro Goods",
-        "baseImagePrompt": "Soft Knit Beanie - Charcoal - Ribbed Cuff"
+        "baseImagePrompt": "Soft Knit Beanie - Charcoal - Ribbed Cuff",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -7572,7 +7611,8 @@
           "cg_internal_note": "Demo batch 500O"
         },
         "manufacturerName": "Brelwick Leather",
-        "baseImagePrompt": "Lightweight Woven Scarf - Dusty Rose - Fringed Edge, Woven fabric construction"
+        "baseImagePrompt": "Lightweight Woven Scarf - Dusty Rose - Fringed Edge, Woven fabric construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -8569,7 +8609,8 @@
           "cg_internal_note": "Demo batch FLFH"
         },
         "manufacturerName": "Tessaro Goods",
-        "baseImagePrompt": "Lightweight Travel Backpack - Navy - Multiple Pockets, Polyester construction"
+        "baseImagePrompt": "Lightweight Travel Backpack - Navy - Multiple Pockets, Polyester construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -9491,7 +9532,7 @@
       ]
     }
   ],
-  "hydratedAt": "2026-11-11T08:15:42.105Z",
+  "hydratedAt": "2026-12-14T15:33:35.159Z",
   "brandColors": {
     "primary": "#6B3F50",
     "secondary": "#D8B8A8"

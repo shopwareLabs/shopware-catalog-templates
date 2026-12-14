@@ -105,5 +105,6 @@
       "hex": "#424242",
       "family": "multicolor"
     }
-  ]
+  ],
+  "salePriceStyle": "regulation-price"
 }

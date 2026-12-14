@@ -52,5 +52,6 @@
     "cg_internal_note": "Demo batch 500O"
   },
   "manufacturerName": "Brelwick Leather",
-  "baseImagePrompt": "Lightweight Woven Scarf - Dusty Rose - Fringed Edge, Woven fabric construction"
+  "baseImagePrompt": "Lightweight Woven Scarf - Dusty Rose - Fringed Edge, Woven fabric construction",
+  "salePriceStyle": "regulation-price"
 }
