@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch EDA4"
   },
   "manufacturerName": "Sprigstream",
-  "baseImagePrompt": "Adjustable Spray Gun - 7 Patterns - Ergonomic Grip, ABS Plastic and TPR construction"
+  "baseImagePrompt": "Adjustable Spray Gun - 7 Patterns - Ergonomic Grip, ABS Plastic and TPR construction",
+  "salePriceStyle": "list-price"
 }

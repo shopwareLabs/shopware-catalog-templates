@@ -40,5 +40,6 @@
     "cg_internal_note": "Demo batch ZRK6"
   },
   "manufacturerName": "Sprigstream",
-  "baseImagePrompt": "Soaker Hose - 15 Metre - Recycled Rubber"
+  "baseImagePrompt": "Soaker Hose - 15 Metre - Recycled Rubber",
+  "salePriceStyle": "list-price"
 }

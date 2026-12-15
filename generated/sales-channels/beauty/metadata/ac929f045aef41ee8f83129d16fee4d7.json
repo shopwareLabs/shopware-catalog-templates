@@ -58,5 +58,6 @@
         "Travel Size": 0.5
       }
     }
-  ]
+  ],
+  "priceDisplay": "variant-cheapest-price"
 }

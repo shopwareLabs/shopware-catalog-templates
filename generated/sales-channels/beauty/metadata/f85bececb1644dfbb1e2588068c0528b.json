@@ -41,5 +41,6 @@
     "cg_internal_note": "Demo batch 556Q"
   },
   "manufacturerName": "Avenelle Derm",
-  "baseImagePrompt": "Renewal Polish Exfoliating Scrub - Fine Sugar - 150g"
+  "baseImagePrompt": "Renewal Polish Exfoliating Scrub - Fine Sugar - 150g",
+  "salePriceStyle": "list-price"
 }

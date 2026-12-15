@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch 9WTB"
   },
   "manufacturerName": "Velmora Atelier",
-  "baseImagePrompt": "Leather Crossbody Bag - Cognac - Structured"
+  "baseImagePrompt": "Leather Crossbody Bag - Cognac - Structured",
+  "salePriceStyle": "list-price"
 }

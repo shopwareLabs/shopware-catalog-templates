@@ -67,5 +67,6 @@
         "5 L": 1.5
       }
     }
-  ]
+  ],
+  "priceDisplay": "variant-cheapest-price"
 }

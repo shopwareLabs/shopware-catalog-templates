@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch QXL3"
   },
   "manufacturerName": "Tavique Atelier",
-  "baseImagePrompt": "Travel Container Set - Leak-Resistant Bottles and Jars - Clear, Plastic construction"
+  "baseImagePrompt": "Travel Container Set - Leak-Resistant Bottles and Jars - Clear, Plastic construction",
+  "salePriceStyle": "list-price"
 }

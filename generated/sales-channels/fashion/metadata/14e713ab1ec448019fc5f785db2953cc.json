@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch MJBV"
   },
   "manufacturerName": "Cavelle Row",
-  "baseImagePrompt": "Structured Shoulder Bag - Cognac - Top Handle, Synthetic Leather construction"
+  "baseImagePrompt": "Structured Shoulder Bag - Cognac - Top Handle, Synthetic Leather construction",
+  "salePriceStyle": "regulation-price"
 }

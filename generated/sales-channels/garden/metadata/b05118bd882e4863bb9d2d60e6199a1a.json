@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch L2FG"
   },
   "manufacturerName": "Alderweave",
-  "baseImagePrompt": "Garden Bench - Acacia - Slatted Seat, Acacia wood construction, Natural Oak finish"
+  "baseImagePrompt": "Garden Bench - Acacia - Slatted Seat, Acacia wood construction, Natural Oak finish",
+  "salePriceStyle": "regulation-price"
 }

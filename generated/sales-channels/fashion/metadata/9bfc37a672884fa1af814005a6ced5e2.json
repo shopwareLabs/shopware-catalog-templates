@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch U69Z"
   },
   "manufacturerName": "Velmora Atelier",
-  "baseImagePrompt": "Knit Cardigan - Cream - Ribbed, Cotton Blend construction"
+  "baseImagePrompt": "Knit Cardigan - Cream - Ribbed, Cotton Blend construction",
+  "salePriceStyle": "list-price"
 }

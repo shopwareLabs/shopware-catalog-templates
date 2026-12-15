@@ -40,5 +40,6 @@
     "cg_internal_note": "Demo batch XR24"
   },
   "manufacturerName": "Avenelle Derm",
-  "baseImagePrompt": "Daily Mineral Sunscreen - SPF 30 - 50ml"
+  "baseImagePrompt": "Daily Mineral Sunscreen - SPF 30 - 50ml",
+  "salePriceStyle": "list-price"
 }

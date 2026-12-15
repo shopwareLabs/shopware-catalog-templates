@@ -2222,7 +2222,8 @@
           "cg_internal_note": "Demo batch LH7P"
         },
         "manufacturerName": "Lunessa Color",
-        "baseImagePrompt": "Pressed Blush Compact - Peach Rose - Soft Matte"
+        "baseImagePrompt": "Pressed Blush Compact - Peach Rose - Soft Matte",
+        "priceDisplay": "tiered-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -2483,7 +2484,8 @@
             "hex": "#ffffff",
             "family": "white"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -2552,7 +2554,8 @@
           "cg_internal_note": "Demo batch W2O5"
         },
         "manufacturerName": "Lunessa Color",
-        "baseImagePrompt": "Creamy Lip Liner - Cocoa Rose - Smooth Glide"
+        "baseImagePrompt": "Creamy Lip Liner - Cocoa Rose - Smooth Glide",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -2927,7 +2930,8 @@
           "cg_internal_note": "Demo batch H8ER"
         },
         "manufacturerName": "Lunessa Color",
-        "baseImagePrompt": "Pressed Eyeshadow Palette - Sunset Neutrals - Soft Matte, Multicolor finish"
+        "baseImagePrompt": "Pressed Eyeshadow Palette - Sunset Neutrals - Soft Matte, Multicolor finish",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -3060,7 +3064,9 @@
           "cg_internal_note": "Demo batch KV82"
         },
         "manufacturerName": "Lunessa Color",
-        "baseImagePrompt": "Nail Polish - Classic Red - Gloss Finish"
+        "baseImagePrompt": "Nail Polish - Classic Red - Gloss Finish",
+        "priceDisplay": "list-price",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -3260,7 +3266,8 @@
               "50ml": 1
             }
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -3407,7 +3414,8 @@
               "Travel Size": 0.5
             }
           }
-        ]
+        ],
+        "priceDisplay": "variant-cheapest-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -3469,7 +3477,8 @@
           "cg_internal_note": "Demo batch 556Q"
         },
         "manufacturerName": "Avenelle Derm",
-        "baseImagePrompt": "Renewal Polish Exfoliating Scrub - Fine Sugar - 150g"
+        "baseImagePrompt": "Renewal Polish Exfoliating Scrub - Fine Sugar - 150g",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -3625,7 +3634,8 @@
           "cg_internal_note": "Demo batch 7PN8"
         },
         "manufacturerName": "Avenelle Derm",
-        "baseImagePrompt": "Sunveil Daily Face Sunscreen - Sheer Tint - 50ml, Light Beige finish"
+        "baseImagePrompt": "Sunveil Daily Face Sunscreen - Sheer Tint - 50ml, Light Beige finish",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -3887,7 +3897,8 @@
           "cg_internal_note": "Demo batch CDOG"
         },
         "manufacturerName": "Avenelle Derm",
-        "baseImagePrompt": "Nourishing Body Lotion - Shea Butter - 250ml"
+        "baseImagePrompt": "Nourishing Body Lotion - Shea Butter - 250ml",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -3948,7 +3959,9 @@
           "cg_internal_note": "Demo batch TM7Y"
         },
         "manufacturerName": "Nuvielle Skin",
-        "baseImagePrompt": "Gentle Cream Cleanser - Oat Extract - 150ml"
+        "baseImagePrompt": "Gentle Cream Cleanser - Oat Extract - 150ml",
+        "priceDisplay": "regulation-price",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -4137,7 +4150,8 @@
           "cg_internal_note": "Demo batch XR24"
         },
         "manufacturerName": "Avenelle Derm",
-        "baseImagePrompt": "Daily Mineral Sunscreen - SPF 30 - 50ml"
+        "baseImagePrompt": "Daily Mineral Sunscreen - SPF 30 - 50ml",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -4923,7 +4937,8 @@
           "cg_internal_note": "Demo batch W32N"
         },
         "manufacturerName": "Avenelle Derm",
-        "baseImagePrompt": "Gentle Daily Face Cleanser - Oat Extract - 150ml"
+        "baseImagePrompt": "Gentle Daily Face Cleanser - Oat Extract - 150ml",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -5112,7 +5127,8 @@
             "hex": "#c9e2f2",
             "family": "blue"
           }
-        ]
+        ],
+        "priceDisplay": "variant-parent-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -5590,7 +5606,8 @@
             "hex": "#fffff0",
             "family": "white"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -5654,7 +5671,8 @@
           "cg_internal_note": "Demo batch 7YB5"
         },
         "manufacturerName": "Mirelle Tools",
-        "baseImagePrompt": "Compact Brush Cleaning Pad - Lavender - Textured Silicone"
+        "baseImagePrompt": "Compact Brush Cleaning Pad - Lavender - Textured Silicone",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -5927,7 +5945,7 @@
       "id": "1866053204a24e1d8bd66c255480cda5",
       "name": "Essential Eye Brush Set - Rose Gold - Five Piece",
       "description": "<p>Create softly blended eye looks with this five-piece essential eye brush set. The selection brings together useful shapes for applying, blending, and refining eyeshadow, helping you move from an even base to more detailed definition. Soft synthetic bristles are designed to pick up and distribute powder and cream formulas with a comfortable feel, while the varied brush heads support different areas of the eyelid and crease.</p><p>Use a broader brush to lay down a wash of color, a tapered blending brush to soften transitions, and a smaller detail brush to add definition along the lash line or inner corner. The set offers a practical foundation for everyday makeup and more layered looks without requiring a large collection of tools. Rose gold-tone handles provide a coordinated, polished finish that looks at home on a vanity or in a brush holder.</p><p>Clean the brushes regularly with a gentle cleanser, rinse the bristles thoroughly, and reshape them before laying flat to dry. Proper care helps keep the brush heads ready for repeated use. Whether you are refreshing your current kit or choosing a useful gift for a makeup enthusiast, this compact set combines versatile eye application tools in one cohesive collection.</p>",
-      "price": 44.99,
+      "price": 45.99,
       "stock": 80,
       "primaryCategoryId": "4b42d90d1415423698f61a9a59a82836",
       "categoryIds": [
@@ -5984,7 +6002,15 @@
           "cg_internal_note": "Demo batch E3HR"
         },
         "manufacturerName": "Tavique Atelier",
-        "baseImagePrompt": "Essential Eye Brush Set - Rose Gold - Five Piece, Synthetic Bristles construction"
+        "baseImagePrompt": "Essential Eye Brush Set - Rose Gold - Five Piece, Synthetic Bristles construction",
+        "packaging": {
+          "unitShortCode": "pc",
+          "purchaseUnit": 5,
+          "referenceUnit": 1,
+          "packUnit": "Set",
+          "packUnitPlural": "Sets",
+          "unitName": "Piece"
+        }
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -6053,7 +6079,8 @@
           "cg_internal_note": "Demo batch JCEB"
         },
         "manufacturerName": "Mirelle Tools",
-        "baseImagePrompt": "Makeup Brush Set - Rose Gold - 8-Piece"
+        "baseImagePrompt": "Makeup Brush Set - Rose Gold - 8-Piece",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -7149,7 +7176,8 @@
           "cg_internal_note": "Demo batch LHMK"
         },
         "manufacturerName": "Mirelle Tools",
-        "baseImagePrompt": "Travel Container Set - Clear - 4 Piece, Reusable Plastic construction"
+        "baseImagePrompt": "Travel Container Set - Clear - 4 Piece, Reusable Plastic construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -7224,7 +7252,7 @@
       "id": "c739357589864cf08b301d7d37665ba0",
       "name": "Professional Brush Set - 12 Pieces - Rose Gold",
       "description": "<p>Create a polished makeup look with a coordinated collection of professional brushes designed for everyday application and detailed finishing. The set includes a useful mix of face and eye brushes, making it easy to apply foundation, blend concealer, sweep on powder, and add definition to the eyes without reaching for mismatched tools.</p><p>Each brush features soft synthetic bristles selected for a smooth, comfortable feel against the skin and even pickup of powder and cream formulas. The varied shapes support different techniques, from broad, sweeping motions to precise blending around the crease and lash line. Handles are designed for a balanced grip and controlled movement, while the warm rose-gold finish brings a refined touch to a vanity or makeup station.</p><p>For best results, use each brush with the formula and area it is designed for, and clean regularly with a suitable brush cleanser. Lay brushes flat or point the bristles downward while drying to help maintain their shape. A practical choice for building a personal kit or refreshing a beauty routine, this set combines versatile application tools with a coordinated, gift-ready look.</p>",
-      "price": 69.99,
+      "price": 64.99,
       "stock": 95,
       "primaryCategoryId": "4b42d90d1415423698f61a9a59a82836",
       "categoryIds": [
@@ -7282,7 +7310,17 @@
           "cg_internal_note": "Demo batch 5INT"
         },
         "manufacturerName": "Mirelle Tools",
-        "baseImagePrompt": "Professional Brush Set - 12 Pieces - Rose Gold, Synthetic Bristles construction"
+        "baseImagePrompt": "Professional Brush Set - 12 Pieces - Rose Gold, Synthetic Bristles construction",
+        "packaging": {
+          "unitShortCode": "pc",
+          "purchaseUnit": 12,
+          "referenceUnit": 1,
+          "packUnit": "Box",
+          "packUnitPlural": "Boxes",
+          "unitName": "Piece"
+        },
+        "priceDisplay": "reference-price",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -7741,7 +7779,8 @@
           "cg_internal_note": "Demo batch QXL3"
         },
         "manufacturerName": "Tavique Atelier",
-        "baseImagePrompt": "Travel Container Set - Leak-Resistant Bottles and Jars - Clear, Plastic construction"
+        "baseImagePrompt": "Travel Container Set - Leak-Resistant Bottles and Jars - Clear, Plastic construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -8937,7 +8976,7 @@
       ]
     }
   ],
-  "hydratedAt": "2026-11-11T08:15:42.312Z",
+  "hydratedAt": "2026-12-14T15:33:31.058Z",
   "brandColors": {
     "primary": "#8C2451",
     "secondary": "#E8B8C8"

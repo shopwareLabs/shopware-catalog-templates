@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch LHMK"
   },
   "manufacturerName": "Mirelle Tools",
-  "baseImagePrompt": "Travel Container Set - Clear - 4 Piece, Reusable Plastic construction"
+  "baseImagePrompt": "Travel Container Set - Clear - 4 Piece, Reusable Plastic construction",
+  "salePriceStyle": "list-price"
 }

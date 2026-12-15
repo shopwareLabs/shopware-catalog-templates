@@ -53,5 +53,6 @@
     "cg_internal_note": "Demo batch H8ER"
   },
   "manufacturerName": "Lunessa Color",
-  "baseImagePrompt": "Pressed Eyeshadow Palette - Sunset Neutrals - Soft Matte, Multicolor finish"
+  "baseImagePrompt": "Pressed Eyeshadow Palette - Sunset Neutrals - Soft Matte, Multicolor finish",
+  "salePriceStyle": "list-price"
 }

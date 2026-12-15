@@ -894,7 +894,8 @@
           "cg_internal_note": "Demo batch 8Q7R"
         },
         "manufacturerName": "Alderweave",
-        "baseImagePrompt": "Garden Dining Chair - Matte Black - Open Weave, Woven Resin construction"
+        "baseImagePrompt": "Garden Dining Chair - Matte Black - Open Weave, Woven Resin construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -1133,7 +1134,8 @@
             "hex": "#1a1a1a",
             "family": "black"
           }
-        ]
+        ],
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -1647,7 +1649,8 @@
           "cg_internal_note": "Demo batch 6BPF"
         },
         "manufacturerName": "Alderweave",
-        "baseImagePrompt": "Garden Parasol - Sand - Crank Lift, Polyester construction"
+        "baseImagePrompt": "Garden Parasol - Sand - Crank Lift, Polyester construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -2087,7 +2090,8 @@
           "cg_internal_note": "Demo batch L2FG"
         },
         "manufacturerName": "Alderweave",
-        "baseImagePrompt": "Garden Bench - Acacia - Slatted Seat, Acacia wood construction, Natural Oak finish"
+        "baseImagePrompt": "Garden Bench - Acacia - Slatted Seat, Acacia wood construction, Natural Oak finish",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -2354,7 +2358,8 @@
           "cg_internal_note": "Demo batch 0AJ2"
         },
         "manufacturerName": "Alderweave",
-        "baseImagePrompt": "Outdoor Storage Box - Slate Grey - Weather-Resistant, Weather-resistant resin construction"
+        "baseImagePrompt": "Outdoor Storage Box - Slate Grey - Weather-Resistant, Weather-resistant resin construction",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -2934,7 +2939,8 @@
             "hex": "#424242",
             "family": "multicolor"
           }
-        ]
+        ],
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 1,
       "type": "physical",
@@ -3195,7 +3201,8 @@
             "hex": "#b87333",
             "family": "orange"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -3334,7 +3341,7 @@
       "id": "de47ad52a22f41aba5372d0660e60445",
       "name": "Herb Seed Collection - Kitchen Garden - 6 Varieties",
       "description": "<p>Start a practical, fragrant kitchen garden with this six-variety herb seed collection. The assortment is designed for home gardeners who want fresh herbs close at hand for everyday cooking, whether planted in a dedicated bed, a sunny patio container, or a series of pots on a windowsill. Growing from seed offers the pleasure of watching each variety develop from its first shoots into useful, leafy plants.</p><p>Sow each herb according to its individual instructions, since germination and spacing needs can differ across varieties. Use a suitable, free-draining seed-starting mix and keep it evenly moist while seeds establish. Once seedlings are strong enough, thin or transplant them to give each plant room to grow. Most culinary herbs thrive with good light and regular harvesting; picking a little at a time encourages fresh growth and helps keep plants productive.</p><p>The collection makes a thoughtful choice for beginner gardeners and experienced cooks alike. Label each sowing so varieties are easy to identify, and place frequently used herbs where they are convenient to harvest. Follow the seed packet guidance for sowing depth, timing, and care in your local growing conditions. A little planning can turn a sunny corner into a dependable source of homegrown flavor.</p>",
-      "price": 17.99,
+      "price": 13.99,
       "stock": 70,
       "primaryCategoryId": "a2ad276ae5244f29972df305201826cf",
       "categoryIds": [
@@ -3388,7 +3395,17 @@
           "cg_internal_note": "Demo batch DA1U"
         },
         "manufacturerName": "Cedarroot",
-        "baseImagePrompt": "Herb Seed Collection - Kitchen Garden - 6 Varieties"
+        "baseImagePrompt": "Herb Seed Collection - Kitchen Garden - 6 Varieties",
+        "packaging": {
+          "unitShortCode": "pc",
+          "purchaseUnit": 6,
+          "referenceUnit": 1,
+          "packUnit": "Pack",
+          "packUnitPlural": "Packs",
+          "unitName": "Piece"
+        },
+        "priceDisplay": "reference-price",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -3590,7 +3607,8 @@
             "hex": "#fffff0",
             "family": "white"
           }
-        ]
+        ],
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -3933,7 +3951,8 @@
             "hex": "#ffffff",
             "family": "white"
           }
-        ]
+        ],
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -4736,7 +4755,8 @@
             "hex": "#36454f",
             "family": "gray"
           }
-        ]
+        ],
+        "priceDisplay": "variant-parent-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -5021,7 +5041,7 @@
       "id": "ee620a4fa18f4b60b501a051c92af936",
       "name": "Vegetable Seed Starter Kit - Kitchen Garden - 6 Varieties",
       "description": "<p>Start a homegrown vegetable garden with this convenient seed starter kit, featuring six varieties selected for kitchen-garden planting. It is a useful option for gardeners who want to begin sowing several crops at once, whether growing in outdoor beds, raised planters, or suitable containers. The packet provides a compact way to organize essential seed varieties and their planting guidance as you plan the season.</p><p>Prepare clean containers or a garden bed with an appropriate growing medium, then sow each variety at the depth and spacing indicated on its packet. Keep the soil evenly moist while seeds germinate and provide suitable light as seedlings emerge. Thin or transplant young plants according to the instructions for each crop, taking care to avoid disturbing delicate roots. Growing times and harvest results depend on variety, local climate, and care, so use the included guidance as your reference.</p><p>For a productive kitchen garden, consider sowing in stages where recommended and keep notes on planting dates and progress. The six-variety assortment is suited to gardeners building a seasonal supply of fresh ingredients at home, and can make an encouraging gift for anyone keen to try growing vegetables. Store unused seeds in a cool, dry place and follow the packet directions for best handling.</p>",
-      "price": 28.99,
+      "price": 27.99,
       "stock": 2,
       "primaryCategoryId": "a2ad276ae5244f29972df305201826cf",
       "categoryIds": [
@@ -5075,7 +5095,15 @@
           "cg_internal_note": "Demo batch XF4O"
         },
         "manufacturerName": "Cedarroot",
-        "baseImagePrompt": "Vegetable Seed Starter Kit - Kitchen Garden - 6 Varieties, Multicolor finish"
+        "baseImagePrompt": "Vegetable Seed Starter Kit - Kitchen Garden - 6 Varieties, Multicolor finish",
+        "packaging": {
+          "unitShortCode": "pc",
+          "purchaseUnit": 6,
+          "referenceUnit": 1,
+          "packUnit": "Pack",
+          "packUnitPlural": "Packs",
+          "unitName": "Piece"
+        }
       },
       "deliveryTimeIndex": 3,
       "type": "physical",
@@ -5216,7 +5244,8 @@
           "cg_internal_note": "Demo batch FZDA"
         },
         "manufacturerName": "Cedarroot",
-        "baseImagePrompt": "Raised Garden Bed - Natural Cedar - Rectangular, Cedar wood construction"
+        "baseImagePrompt": "Raised Garden Bed - Natural Cedar - Rectangular, Cedar wood construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -5913,7 +5942,8 @@
             "hex": "#e2725b",
             "family": "orange"
           }
-        ]
+        ],
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -6550,7 +6580,8 @@
             "hex": "#ea580c",
             "family": "orange"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -6795,7 +6826,9 @@
           "cg_internal_note": "Demo batch G44H"
         },
         "manufacturerName": "Dewvale",
-        "baseImagePrompt": "Digital Water Timer - Single Outlet - Black"
+        "baseImagePrompt": "Digital Water Timer - Single Outlet - Black",
+        "priceDisplay": "list-price",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -7000,7 +7033,8 @@
           "cg_internal_note": "Demo batch EDA4"
         },
         "manufacturerName": "Sprigstream",
-        "baseImagePrompt": "Adjustable Spray Gun - 7 Patterns - Ergonomic Grip, ABS Plastic and TPR construction"
+        "baseImagePrompt": "Adjustable Spray Gun - 7 Patterns - Ergonomic Grip, ABS Plastic and TPR construction",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -7149,7 +7183,8 @@
           "cg_internal_note": "Demo batch ZRK6"
         },
         "manufacturerName": "Sprigstream",
-        "baseImagePrompt": "Soaker Hose - 15 Metre - Recycled Rubber"
+        "baseImagePrompt": "Soaker Hose - 15 Metre - Recycled Rubber",
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -7433,7 +7468,8 @@
               "5 L": 1.5
             }
           }
-        ]
+        ],
+        "priceDisplay": "variant-cheapest-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -7892,7 +7928,9 @@
           "cg_internal_note": "Demo batch E6FB"
         },
         "manufacturerName": "Sprigstream",
-        "baseImagePrompt": "Adjustable Oscillating Sprinkler - 18 Nozzles - Blue, ABS plastic construction"
+        "baseImagePrompt": "Adjustable Oscillating Sprinkler - 18 Nozzles - Blue, ABS plastic construction",
+        "priceDisplay": "regulation-price",
+        "salePriceStyle": "regulation-price"
       },
       "deliveryTimeIndex": 2,
       "type": "physical",
@@ -8094,7 +8132,8 @@
             "hex": "#808000",
             "family": "green"
           }
-        ]
+        ],
+        "salePriceStyle": "list-price"
       },
       "deliveryTimeIndex": 4,
       "type": "physical",
@@ -8158,7 +8197,8 @@
           "cg_internal_note": "Demo batch UU0G"
         },
         "manufacturerName": "Dewvale",
-        "baseImagePrompt": "Rain Barrel Diverter Kit - Universal Fit - Black, UV-resistant plastic construction"
+        "baseImagePrompt": "Rain Barrel Diverter Kit - Universal Fit - Black, UV-resistant plastic construction",
+        "priceDisplay": "tiered-price"
       },
       "deliveryTimeIndex": 0,
       "type": "physical",
@@ -9358,7 +9398,7 @@
       ]
     }
   ],
-  "hydratedAt": "2026-11-11T08:15:42.464Z",
+  "hydratedAt": "2026-12-14T15:33:37.330Z",
   "brandColors": {
     "primary": "#2E5D3A",
     "secondary": "#A8C686"

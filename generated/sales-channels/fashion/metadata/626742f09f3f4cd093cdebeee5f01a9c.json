@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch 2ND2"
   },
   "manufacturerName": "Tessaro Goods",
-  "baseImagePrompt": "Classic Cat-Eye Sunglasses - Tortoiseshell - Smoke Lens, Acetate construction"
+  "baseImagePrompt": "Classic Cat-Eye Sunglasses - Tortoiseshell - Smoke Lens, Acetate construction",
+  "salePriceStyle": "regulation-price"
 }

@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch Y48L"
   },
   "manufacturerName": "Cavelle Row",
-  "baseImagePrompt": "Wrap Midi Dress - Dusty Rose - V-Neck"
+  "baseImagePrompt": "Wrap Midi Dress - Dusty Rose - V-Neck",
+  "salePriceStyle": "regulation-price"
 }

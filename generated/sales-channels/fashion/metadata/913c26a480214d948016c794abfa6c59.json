@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch OU3W"
   },
   "manufacturerName": "Tessaro Goods",
-  "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Gold-tone alloy construction"
+  "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Gold-tone alloy construction",
+  "salePriceStyle": "regulation-price"
 }

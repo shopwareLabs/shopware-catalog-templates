@@ -52,5 +52,6 @@
     "cg_internal_note": "Demo batch HRWR"
   },
   "manufacturerName": "Brelwick Leather",
-  "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Stainless Steel construction"
+  "baseImagePrompt": "Minimalist Pendant Necklace - Gold - Round Disc, Stainless Steel construction",
+  "salePriceStyle": "regulation-price"
 }

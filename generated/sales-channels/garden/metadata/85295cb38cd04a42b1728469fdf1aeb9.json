@@ -43,5 +43,6 @@
     "cg_internal_note": "Demo batch UU0G"
   },
   "manufacturerName": "Dewvale",
-  "baseImagePrompt": "Rain Barrel Diverter Kit - Universal Fit - Black, UV-resistant plastic construction"
+  "baseImagePrompt": "Rain Barrel Diverter Kit - Universal Fit - Black, UV-resistant plastic construction",
+  "priceDisplay": "tiered-price"
 }

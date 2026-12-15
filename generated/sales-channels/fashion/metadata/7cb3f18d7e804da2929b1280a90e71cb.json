@@ -45,5 +45,6 @@
     "cg_internal_note": "Demo batch 671R"
   },
   "manufacturerName": "Velmora Atelier",
-  "baseImagePrompt": "Woven Sun Hat - Natural - Wide Brim, Woven Straw construction"
+  "baseImagePrompt": "Woven Sun Hat - Natural - Wide Brim, Woven Straw construction",
+  "salePriceStyle": "regulation-price"
 }

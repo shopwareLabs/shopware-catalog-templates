@@ -48,5 +48,6 @@
     "cg_internal_note": "Demo batch FLFH"
   },
   "manufacturerName": "Tessaro Goods",
-  "baseImagePrompt": "Lightweight Travel Backpack - Navy - Multiple Pockets, Polyester construction"
+  "baseImagePrompt": "Lightweight Travel Backpack - Navy - Multiple Pockets, Polyester construction",
+  "salePriceStyle": "list-price"
 }

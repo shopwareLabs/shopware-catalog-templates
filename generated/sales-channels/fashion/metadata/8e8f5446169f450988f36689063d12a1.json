@@ -112,5 +112,6 @@
       "hex": "#722f37",
       "family": "red"
     }
-  ]
+  ],
+  "priceDisplay": "variant-parent-price"
 }

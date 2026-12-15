@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch CDOG"
   },
   "manufacturerName": "Avenelle Derm",
-  "baseImagePrompt": "Nourishing Body Lotion - Shea Butter - 250ml"
+  "baseImagePrompt": "Nourishing Body Lotion - Shea Butter - 250ml",
+  "salePriceStyle": "list-price"
 }

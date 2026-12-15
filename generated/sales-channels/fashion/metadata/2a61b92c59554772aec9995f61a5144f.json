@@ -117,5 +117,6 @@
       "hex": "#d2b48c",
       "family": "beige"
     }
-  ]
+  ],
+  "salePriceStyle": "list-price"
 }

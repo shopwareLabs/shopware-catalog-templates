@@ -44,5 +44,6 @@
     "cg_internal_note": "Demo batch 0AJ2"
   },
   "manufacturerName": "Alderweave",
-  "baseImagePrompt": "Outdoor Storage Box - Slate Grey - Weather-Resistant, Weather-resistant resin construction"
+  "baseImagePrompt": "Outdoor Storage Box - Slate Grey - Weather-Resistant, Weather-resistant resin construction",
+  "salePriceStyle": "regulation-price"
 }

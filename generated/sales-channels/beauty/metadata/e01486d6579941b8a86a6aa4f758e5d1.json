@@ -48,5 +48,7 @@
     "cg_internal_note": "Demo batch KV82"
   },
   "manufacturerName": "Lunessa Color",
-  "baseImagePrompt": "Nail Polish - Classic Red - Gloss Finish"
+  "baseImagePrompt": "Nail Polish - Classic Red - Gloss Finish",
+  "priceDisplay": "list-price",
+  "salePriceStyle": "list-price"
 }

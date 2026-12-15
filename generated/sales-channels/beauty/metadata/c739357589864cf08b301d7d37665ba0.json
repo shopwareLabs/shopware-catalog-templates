@@ -48,5 +48,15 @@
     "cg_internal_note": "Demo batch 5INT"
   },
   "manufacturerName": "Mirelle Tools",
-  "baseImagePrompt": "Professional Brush Set - 12 Pieces - Rose Gold, Synthetic Bristles construction"
+  "baseImagePrompt": "Professional Brush Set - 12 Pieces - Rose Gold, Synthetic Bristles construction",
+  "packaging": {
+    "unitShortCode": "pc",
+    "purchaseUnit": 12,
+    "referenceUnit": 1,
+    "packUnit": "Box",
+    "packUnitPlural": "Boxes",
+    "unitName": "Piece"
+  },
+  "priceDisplay": "reference-price",
+  "salePriceStyle": "list-price"
 }

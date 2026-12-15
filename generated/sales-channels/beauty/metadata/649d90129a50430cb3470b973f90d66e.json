@@ -52,5 +52,6 @@
     "cg_internal_note": "Demo batch 7PN8"
   },
   "manufacturerName": "Avenelle Derm",
-  "baseImagePrompt": "Sunveil Daily Face Sunscreen - Sheer Tint - 50ml, Light Beige finish"
+  "baseImagePrompt": "Sunveil Daily Face Sunscreen - Sheer Tint - 50ml, Light Beige finish",
+  "salePriceStyle": "regulation-price"
 }

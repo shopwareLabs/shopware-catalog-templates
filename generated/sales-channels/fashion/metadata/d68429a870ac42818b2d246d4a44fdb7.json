@@ -43,5 +43,13 @@
     "cg_internal_note": "Demo batch 4XU0"
   },
   "manufacturerName": "Cavelle Row",
-  "baseImagePrompt": "Gold Hoop Earrings - Polished Gold - Medium, Metal construction"
+  "baseImagePrompt": "Gold Hoop Earrings - Polished Gold - Medium, Metal construction",
+  "packaging": {
+    "unitShortCode": "pc",
+    "purchaseUnit": 2,
+    "referenceUnit": 1,
+    "packUnit": "Pair",
+    "packUnitPlural": "Pairs",
+    "unitName": "Piece"
+  }
 }
